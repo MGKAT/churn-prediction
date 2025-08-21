@@ -1,0 +1,15 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter/Marimo
+.ipynb_checkpoints/
+.marimo/
+
+# Données locales
+data/
+!data/.gitkeep
+
+# Secrets
+.env
